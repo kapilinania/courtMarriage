@@ -138,13 +138,22 @@
     <priority>0.85</priority>
   </url>
 
+  <!-- Complete Court Marriage & Registration Guide -->
+  <url>
+    <loc>https://www.courtmarriageguwahati.com/court-marriage-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://www.courtmarriageguwahati.com/court-marriage-guide/"/>
+    <lastmod>2026-12-26T00:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
   <!-- FAQ Knowledge Base Center -->
   <url>
     <loc>https://www.courtmarriageguwahati.com/faq/</loc>
     <xhtml:link rel="alternate" hreflang="en-in" href="https://www.courtmarriageguwahati.com/faq/"/>
-    <lastmod>2026-08-15T12:00:00+05:30</lastmod>
+    <lastmod>2026-12-26T00:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
   </url>
 
   <!-- Client Marriage Gallery -->
